@@ -104,27 +104,31 @@ export const skills = [
   { group: "Delivery", items: ["Jenkins", "OpenShift", "Docker", "Cloudflare", "Git and GitHub", "Jira", "Confluence"] },
 ];
 
+// Side projects. Add a screenshot by putting it in /public/projects and setting image, e.g. "/projects/studybud.png".
 export const projects = [
   {
     name: "StudyBud",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
     description:
-      "A study app that turns uploaded notes into study notes, quizzes and spaced-repetition flashcards, with progress tracked by module. Everything is built except the hookup to a live AI API.",
+      "Turns uploaded notes into quizzes and spaced-repetition flashcards.",
     href: "https://github.com/athenkosi-nomavila/StudyBud",
+    image: null,
   },
   {
     name: "Store",
     stack: ["Laravel", "PHP", "MySQL", "PHPUnit"],
     description:
-      "A complete online store with search, categories and an admin area. Hardened against SQL injection, XSS, CSRF and malicious uploads, with each control documented and covered by tests.",
+      "An online shop with every security control documented and tested.",
     href: "https://github.com/athenkosi-nomavila/store",
+    image: null,
   },
   {
     name: "SecretsProtection",
     stack: ["Java"],
     description:
-      "A demo of a timing attack that recovers a 6-digit 2FA code in at most 60 guesses, alongside the constant-time fix.",
+      "A timing attack that cracks a 2FA code in 60 guesses, and the fix.",
     href: "https://github.com/athenkosi-nomavila/SecretsProtection-",
+    image: null,
   },
 ];
 
