@@ -74,3 +74,27 @@ export const skills = [
   { group: "AI", items: ["OpenAI API integration", "Prompt design and guardrails"] },
   { group: "Delivery", items: ["Jenkins", "OpenShift", "Docker", "Cloudflare", "Git and GitHub", "Jira", "Confluence"] },
 ];
+
+export const projects = [
+  {
+    name: "StudyBud",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    description:
+      "A study app that turns uploaded notes into study notes, quizzes and spaced-repetition flashcards, with progress tracked by module. Everything is built except the hookup to a live AI API.",
+    href: "https://github.com/athenkosi-nomavila/StudyBud",
+  },
+  {
+    name: "Store",
+    stack: ["Laravel", "PHP", "MySQL", "PHPUnit"],
+    description:
+      "A complete online store with search, categories and an admin area. Hardened against SQL injection, XSS, CSRF and malicious uploads, with each control documented and covered by tests.",
+    href: "https://github.com/athenkosi-nomavila/store",
+  },
+  {
+    name: "SecretsProtection",
+    stack: ["Java"],
+    description:
+      "A demo of a timing attack that recovers a 6-digit 2FA code in at most 60 guesses, alongside the constant-time fix.",
+    href: "https://github.com/athenkosi-nomavila/SecretsProtection-",
+  },
+];

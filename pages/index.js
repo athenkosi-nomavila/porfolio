@@ -2,7 +2,7 @@ import Head from "next/head";
 import Image from "next/image";
 import { AiFillLinkedin, AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import athi from "../public/avatar.png";
-import { profile, about, experience, skills } from "../data/profile";
+import { profile, about, experience, skills, projects } from "../data/profile";
 
 function SectionHeading({ children }) {
   return (
@@ -130,6 +130,31 @@ export default function Home() {
           {/* Projects */}
           <section className="shadow-2xl px-6 py-16">
             <SectionHeading>Projects</SectionHeading>
+            <div className="grid gap-6 md:grid-cols-3">
+              {projects.map((project) => (
+                <a
+                  key={project.name}
+                  href={project.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex flex-col rounded-2xl bg-white/60 p-6 shadow-lg hover:bg-white/80 transition"
+                >
+                  <h3 className="text-xl font-medium text-gray-900">{project.name}</h3>
+                  <p className="py-3 text-gray-800 leading-7 flex-1">{project.description}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {project.stack.map((item) => (
+                      <Tag key={item}>{item}</Tag>
+                    ))}
+                  </div>
+                  <span className="pt-4 text-sm text-blue-700 underline">View on GitHub</span>
+                </a>
+              ))}
+            </div>
+          </section>
+
+          {/* Earlier projects */}
+          <section className="shadow-2xl px-6 py-16">
+            <SectionHeading>Earlier projects</SectionHeading>
             <div className="loom">
               <iframe
                 src="https://www.loom.com/embed/9766a9278ac24dacbbd21cbf1a113f87?sid=9de22041-2f95-405d-b6fb-81056039b9e8"
