@@ -25,8 +25,8 @@ export default function SelectedWork() {
   const { featured, others } = selectedWork;
 
   return (
-    <section id="work" className="bg-sand px-5 py-20 text-[#2A1B12] sm:px-8">
-      <div className="mx-auto max-w-6xl">
+    <section id="work" className="bg-sand py-20 text-[#2A1B12]">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <h2 className="mb-8 font-serif text-[clamp(2rem,4vw,2.75rem)] font-bold">Selected work</h2>
 
         <div className="grid gap-4 md:grid-cols-2">

@@ -2,8 +2,8 @@ import { profile } from "../data/profile";
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-warm px-5 py-[72px] text-[#1C0F08] sm:px-8">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6">
+    <section id="contact" className="bg-warm py-[72px] text-[#1C0F08]">
+      <div className="mx-auto flex max-w-6xl px-5 sm:px-8 flex-wrap items-center justify-between gap-6">
         <div>
           <h2 className="font-serif text-[clamp(2.125rem,5vw,3.25rem)] font-bold leading-none">
             Let&apos;s work together.
