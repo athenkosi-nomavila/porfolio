@@ -2,12 +2,7 @@ import Head from "next/head";
 import Image from "next/image";
 import { AiFillLinkedin, AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import athi from "../public/avatar.png";
-import java from "../public/java.png";
-import javascript from "../public/js.png";
-import html from "../public/html.png";
-import css from "../public/css.png";
-import python from "../public/python.png";
-import { profile, about, experience } from "../data/profile";
+import { profile, about, experience, skills } from "../data/profile";
 
 function SectionHeading({ children }) {
   return (
@@ -24,6 +19,14 @@ function Points({ points }) {
         <li key={point}>{point}</li>
       ))}
     </ul>
+  );
+}
+
+function Tag({ children }) {
+  return (
+    <span className="inline-block rounded-full bg-white/70 px-3 py-1 text-sm text-gray-800">
+      {children}
+    </span>
   );
 }
 
@@ -110,27 +113,17 @@ export default function Home() {
           {/* Skills */}
           <section className="shadow-2xl px-6 py-16">
             <SectionHeading>Skills</SectionHeading>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 place-items-center">
-              <div className="flex flex-col items-center">
-                <h3 className="font-bold">Java</h3>
-                <Image src={java} alt="Java logo" className="h-16 w-16 md:h-20 md:w-20" />
-              </div>
-              <div className="flex flex-col items-center">
-                <h3 className="font-bold">Javascript</h3>
-                <Image src={javascript} alt="JavaScript logo" className="h-16 w-16 md:h-20 md:w-20" />
-              </div>
-              <div className="flex flex-col items-center">
-                <h3 className="font-bold">HTML</h3>
-                <Image src={html} alt="HTML logo" className="h-16 w-16 md:h-20 md:w-20" />
-              </div>
-              <div className="flex flex-col items-center">
-                <h3 className="font-bold">CSS</h3>
-                <Image src={css} alt="CSS logo" className="h-16 w-16 md:h-20 md:w-20" />
-              </div>
-              <div className="flex flex-col items-center">
-                <h3 className="font-bold">Python</h3>
-                <Image src={python} alt="Python logo" className="h-16 w-16 md:h-20 md:w-20" />
-              </div>
+            <div className="max-w-3xl mx-auto space-y-6">
+              {skills.map((skill) => (
+                <div key={skill.group}>
+                  <h3 className="font-medium text-gray-900 pb-2">{skill.group}</h3>
+                  <div className="flex flex-wrap gap-2">
+                    {skill.items.map((item) => (
+                      <Tag key={item}>{item}</Tag>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </section>
 
