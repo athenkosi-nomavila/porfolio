@@ -2,7 +2,7 @@ import Head from "next/head";
 import Image from "next/image";
 import { AiFillLinkedin, AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import athi from "../public/avatar.png";
-import { profile, about, experience, skills, projects } from "../data/profile";
+import { profile, about, experience, skills, projects, earlierProjects } from "../data/profile";
 
 function SectionHeading({ children }) {
   return (
@@ -155,33 +155,21 @@ export default function Home() {
           {/* Earlier projects */}
           <section className="shadow-2xl px-6 py-16">
             <SectionHeading>Earlier projects</SectionHeading>
-            <div className="loom">
-              <iframe
-                src="https://www.loom.com/embed/9766a9278ac24dacbbd21cbf1a113f87?sid=9de22041-2f95-405d-b6fb-81056039b9e8"
-                allowFullScreen
-                className="loom-frame"
-              ></iframe>
-            </div>
-            <div className="loom">
-              <iframe
-                src="https://www.loom.com/embed/19d66eb756724041b496459f667802ca?sid=ba357b58-3a65-4c66-bcdf-8660b2bbbfaf"
-                allowFullScreen
-                className="loom-frame"
-              ></iframe>
-            </div>
-            <div className="loom">
-              <iframe
-                src="https://www.loom.com/embed/3c2f2ca01b4c40bbae6922d616a3895d?sid=8846f3bd-96fb-453e-9738-f663eda3cc04"
-                allowFullScreen
-                className="loom-frame"
-              ></iframe>
-            </div>
-            <div className="loom">
-              <iframe
-                src="https://www.loom.com/embed/21fdda05d04643ce86dc354c4f344e91"
-                allowFullScreen
-                className="loom-frame"
-              ></iframe>
+            <div className="grid gap-10 md:grid-cols-2">
+              {earlierProjects.map((project) => (
+                <div key={project.name}>
+                  <h3 className="text-xl font-medium text-gray-900">{project.name}</h3>
+                  <p className="pb-4 text-gray-800">{project.description}</p>
+                  <div className="loom">
+                    <iframe
+                      src={project.loom}
+                      title={`${project.name} walkthrough`}
+                      allowFullScreen
+                      className="loom-frame"
+                    ></iframe>
+                  </div>
+                </div>
+              ))}
             </div>
           </section>
 

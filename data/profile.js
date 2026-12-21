@@ -98,3 +98,27 @@ export const projects = [
     href: "https://github.com/athenkosi-nomavila/SecretsProtection-",
   },
 ];
+
+// The earlier projects, each with a Loom walkthrough. Check each video matches its project.
+export const earlierProjects = [
+  {
+    name: "CalCorner",
+    description: "Scrapes cricket fixtures with JSDOM and adds them to Google Calendar through Google APIs.",
+    loom: "https://www.loom.com/embed/9766a9278ac24dacbbd21cbf1a113f87?sid=9de22041-2f95-405d-b6fb-81056039b9e8",
+  },
+  {
+    name: "SnapExchange",
+    description: "A mobile currency converter that takes amounts by camera, text or voice.",
+    loom: "https://www.loom.com/embed/19d66eb756724041b496459f667802ca?sid=ba357b58-3a65-4c66-bcdf-8660b2bbbfaf",
+  },
+  {
+    name: "SmartCasa",
+    description: "Opens a garage door through a Raspberry Pi, using reed switches to report whether it is open.",
+    loom: "https://www.loom.com/embed/3c2f2ca01b4c40bbae6922d616a3895d?sid=8846f3bd-96fb-453e-9738-f663eda3cc04",
+  },
+  {
+    name: "Load-Shedding Indicator",
+    description: "A Raspberry Pi wired to the power supply that shows live power status on a web page.",
+    loom: "https://www.loom.com/embed/21fdda05d04643ce86dc354c4f344e91",
+  },
+];
