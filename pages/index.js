@@ -1,8 +1,6 @@
 import Head from "next/head";
-import Image from "next/image";
-import { AiFillLinkedin, AiFillGithub, AiOutlineMail } from "react-icons/ai";
-import athi from "../public/avatar.png";
-import { profile, about, experience, skills, projects, earlierProjects } from "../data/profile";
+import Hero from "../components/Hero";
+import { profile, experience, skills, projects, earlierProjects } from "../data/profile";
 
 function SectionHeading({ children }) {
   return (
@@ -35,46 +33,16 @@ export default function Home() {
     <div>
       <Head>
         <title>{`${profile.name} | ${profile.title}`}</title>
-        <meta name="description" content={`${profile.name}, ${profile.title}. ${profile.tagline}`} />
+        <meta name="description" content={`${profile.name}, ${profile.title}. ${profile.intro}`} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <main className="p-4 sm:p-10 bg-sky-100 min-h-screen">
-        <div className="mx-auto max-w-5xl bg-gradient-to-b from-blue-300 to-purple-300 rounded-3xl overflow-hidden">
-          {/* Hero */}
-          <section className="shadow-2xl px-6 py-10 text-center">
-            <nav className="flex justify-center sm:justify-start gap-8 text-4xl text-gray-800 pb-10">
-              <a href={profile.github} aria-label="GitHub" target="_blank" rel="noreferrer">
-                <AiFillGithub />
-              </a>
-              <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer">
-                <AiFillLinkedin />
-              </a>
-              <a href={`mailto:${profile.email}`} aria-label="Email">
-                <AiOutlineMail />
-              </a>
-            </nav>
-            <h1 className="text-5xl md:text-7xl font-medium text-blue-600">{profile.name}</h1>
-            <p className="text-2xl md:text-4xl py-4 text-gray-900">{profile.title}</p>
-            <p className="text-lg md:text-xl max-w-2xl mx-auto text-gray-800 leading-8">
-              {profile.tagline}
-            </p>
-            <div className="relative mx-auto mt-10 bg-orange-200 rounded-full w-64 h-64 md:w-80 md:h-80 overflow-hidden">
-              <Image src={athi} alt={profile.name} fill className="object-cover" priority />
-            </div>
-          </section>
+      <main className="bg-forest text-ink">
+        <Hero />
 
-          {/* About */}
-          <section className="shadow-2xl px-6 py-16">
-            <SectionHeading>About</SectionHeading>
-            <div className="max-w-3xl mx-auto space-y-5 text-lg md:text-xl leading-8 text-gray-800">
-              {about.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
-          </section>
-
+        <div className="bg-sand p-4 sm:p-10">
+        <div className="mx-auto max-w-5xl">
           {/* Experience */}
           <section className="shadow-2xl px-6 py-16">
             <SectionHeading>Experience</SectionHeading>
@@ -178,6 +146,7 @@ export default function Home() {
               {profile.email}
             </a>
           </footer>
+        </div>
         </div>
       </main>
     </div>
