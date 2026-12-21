@@ -1,6 +1,11 @@
 import { useState } from "react";
 import { profile } from "../data/profile";
 
+const initials = profile.name
+  .split(" ")
+  .map((part) => part[0])
+  .join("");
+
 const links = [
   { label: "Work", href: "#work" },
   { label: "Projects", href: "#projects" },
@@ -27,8 +32,12 @@ export default function Nav() {
 
   return (
     <nav className="flex items-center justify-between gap-4">
-      <a href="#top" className="font-serif text-xl font-bold">
-        {profile.name}
+      <a
+        href="#top"
+        aria-label={`${profile.name}, back to top`}
+        className="flex h-11 w-11 items-center justify-center rounded-full border border-forest-line font-serif text-lg font-bold transition-colors hover:border-warm hover:text-warm"
+      >
+        {initials}
       </a>
 
       <div className="hidden md:flex items-center gap-6">
