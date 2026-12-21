@@ -14,11 +14,11 @@ function ProjectCard({ project }) {
           <Image src={project.image} alt={`${project.name} screenshot`} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover object-top" />
         </div>
       ) : null}
-      <div className={project.image ? "pt-4" : "px-2 pt-2"}>
+      <div className={`flex flex-1 flex-col ${project.image ? "pt-4" : "px-2 pt-2"}`}>
         <h3 className="font-serif text-2xl font-bold">{project.name}</h3>
         <p className="mt-1 text-[0.9375rem] leading-relaxed text-muted">{project.description}</p>
         <p className="mt-3 text-sm text-[#9FB3A9]">{project.stack.join(" · ")}</p>
-        <span className="mt-3 inline-block text-sm font-semibold text-warm group-hover:underline">
+        <span className="mt-auto inline-block pt-3 text-sm font-semibold text-warm group-hover:underline">
           View on GitHub ↗
         </span>
       </div>
