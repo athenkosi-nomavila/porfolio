@@ -1,22 +1,13 @@
 import Head from "next/head";
 import Hero from "../components/Hero";
-import { profile, experience, skills, projects, earlierProjects } from "../data/profile";
+import SelectedWork from "../components/SelectedWork";
+import { profile, skills, projects, earlierProjects } from "../data/profile";
 
 function SectionHeading({ children }) {
   return (
     <h2 className="text-4xl md:text-5xl font-medium text-center text-gray-900 pb-10">
       {children}
     </h2>
-  );
-}
-
-function Points({ points }) {
-  return (
-    <ul className="list-disc pl-5 space-y-2 text-gray-800 leading-7">
-      {points.map((point) => (
-        <li key={point}>{point}</li>
-      ))}
-    </ul>
   );
 }
 
@@ -40,44 +31,10 @@ export default function Home() {
 
       <main className="bg-forest text-ink">
         <Hero />
+        <SelectedWork />
 
         <div className="bg-sand p-4 sm:p-10">
         <div className="mx-auto max-w-5xl">
-          {/* Experience */}
-          <section className="shadow-2xl px-6 py-16">
-            <SectionHeading>Experience</SectionHeading>
-            <div className="max-w-3xl mx-auto space-y-12">
-              {experience.map((job) => (
-                <article key={job.role + job.company}>
-                  <h3 className="text-2xl font-medium text-gray-900">{job.role}</h3>
-                  <p className="text-lg text-gray-800">{job.company}</p>
-                  <p className="text-sm text-gray-700 pb-4">
-                    {job.dates}
-                    {job.stack ? ` · ${job.stack}` : ""}
-                    {job.link ? (
-                      <>
-                        {" · "}
-                        <a href={job.link.href} target="_blank" rel="noreferrer" className="underline">
-                          {job.link.label}
-                        </a>
-                      </>
-                    ) : null}
-                  </p>
-                  {job.points ? <Points points={job.points} /> : null}
-                  {job.projects
-                    ? job.projects.map((project) => (
-                        <div key={project.name} className="pt-4">
-                          <h4 className="text-lg font-medium text-gray-900">{project.name}</h4>
-                          <p className="text-sm text-gray-700 pb-3">{project.stack}</p>
-                          <Points points={project.points} />
-                        </div>
-                      ))
-                    : null}
-                </article>
-              ))}
-            </div>
-          </section>
-
           {/* Skills */}
           <section className="shadow-2xl px-6 py-16">
             <SectionHeading>Skills</SectionHeading>
