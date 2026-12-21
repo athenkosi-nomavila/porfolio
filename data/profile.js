@@ -44,57 +44,7 @@ export const selectedWork = {
   ],
 };
 
-export const experience = [
-  {
-    role: "Freelance Web Developer",
-    company: "ATT Sporting Solutions (Pty) Ltd",
-    dates: "Nov 2026 – Present",
-    stack: "Eleventy, Tailwind CSS, JavaScript, Cloudflare",
-    link: { label: "attsporting.co.za", href: "https://attsporting.co.za" },
-    points: [
-      "Designed and built the live website for a youth cricket development company and its two programmes, the Irish Cricket Academy and the Youth Test Series.",
-      "Kept page content in structured data files, so text and contact details can change without touching templates.",
-      "Set up Cloudflare hosting with a preview link for every pull request and automatic publishing on merge.",
-    ],
-  },
-  {
-    role: "Consultant Developer",
-    company: "Khabane Majestic Consulting (placed at Absa)",
-    dates: "Jul 2023 – Oct 2026",
-    projects: [
-      {
-        name: "Absa Ghana: Corporate & Investment Banking online account opening",
-        stack: "Java 21, Spring Boot, Angular, TypeScript, MongoDB, microservices, Jenkins, OpenShift",
-        points: [
-          "Helped take a fully digital account-opening platform from inception to production, replacing a paper-based, in-branch process. It has processed 150+ applications and was 2nd runner-up for Absa's Bank Project of the Year.",
-          "Built document validation and integrated a third-party malware scanner, stopping suspicious uploads before they reached reviewers.",
-          "Integrated Ghana's home affairs system for identity verification with live photo capture, so applicants no longer needed an in-person visit.",
-          "Built automatic PDF generation so applicants could review and confirm their application before approval.",
-          "Built the reviewer portal that Relationship Managers and senior staff now use daily to review documents, request information and approve applications remotely.",
-        ],
-      },
-      {
-        name: "Absa cybersecurity mobile app (pre-release)",
-        stack: "Ionic, Angular, Firebase, Java, Spring Boot, OpenAI API",
-        points: [
-          "Built an AI chatbot that checks text, links and images for scams, with prompt guardrails that keep answers on cybersecurity and limit hallucination.",
-          "Built an Android scanner that flags untrusted installed apps, steering stakeholders away from more invasive scanning.",
-          "Built a scam-reporting flow that feeds Absa's content management portal, where the team reviews reports and replies to the user.",
-        ],
-      },
-    ],
-  },
-  {
-    role: "Technical Mentor and Bootcamp Volunteer",
-    company: "WeThinkCode",
-    dates: "May 2022 – Dec 2022",
-    points: [
-      "Mentored 8 first-year students through check-ins, workshops on topics they found hard, and one-on-ones on their progress and well-being.",
-      "Helped select students, mentored bootcampers and reviewed group projects.",
-    ],
-  },
-];
-
+// Not shown on the site right now (the redesign has no Skills section). Kept here in case it comes back.
 export const skills = [
   { group: "Languages", items: ["Java", "TypeScript", "JavaScript", "Python", "PHP", "SQL", "HTML & CSS"] },
   { group: "Frontend", items: ["Angular", "Ionic", "React", "Next.js", "Tailwind CSS", "Eleventy"] },
