@@ -15,6 +15,35 @@ export const profile = {
   cv: null,
 };
 
+// The "Selected work" section near the top of the page.
+export const selectedWork = {
+  featured: {
+    label: "Absa Ghana · Consultant developer, 2023 – 2026",
+    title: "Digital account opening for corporate banking",
+    description:
+      "Replaced paper, in-branch applications with one online flow. I built upload checks with malware scanning, identity checks with live photo capture, PDF generation, and the portal staff use to approve applications.",
+    facts: [
+      { term: "Result", detail: "150+ applications, Project of the Year finalist" },
+      { term: "Stack", detail: "Java 21, Spring Boot, Angular, MongoDB, OpenShift" },
+    ],
+  },
+  others: [
+    {
+      label: "Absa · Pre-release",
+      title: "AI scam checker",
+      description:
+        "A mobile app where people send a message, link or screenshot and learn whether it's a scam, then report it to Absa.",
+      stack: "Ionic · Angular · Firebase · OpenAI",
+    },
+    {
+      label: "Freelance · Live",
+      title: "ATT Sporting Solutions",
+      description: "Designed and built the website for a youth cricket company and its two programmes.",
+      link: { label: "Visit attsporting.co.za", href: "https://attsporting.co.za" },
+    },
+  ],
+};
+
 export const experience = [
   {
     role: "Freelance Web Developer",
