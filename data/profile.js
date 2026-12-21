@@ -65,3 +65,12 @@ export const experience = [
     ],
   },
 ];
+
+export const skills = [
+  { group: "Languages", items: ["Java", "TypeScript", "JavaScript", "Python", "PHP", "SQL", "HTML & CSS"] },
+  { group: "Frontend", items: ["Angular", "Ionic", "React", "Next.js", "Tailwind CSS", "Eleventy"] },
+  { group: "Backend", items: ["Spring Boot", "REST APIs", "Microservices", "Laravel"] },
+  { group: "Data", items: ["PostgreSQL", "MongoDB", "MySQL", "Supabase", "Firebase"] },
+  { group: "AI", items: ["OpenAI API integration", "Prompt design and guardrails"] },
+  { group: "Delivery", items: ["Jenkins", "OpenShift", "Docker", "Cloudflare", "Git and GitHub", "Jira", "Confluence"] },
+];
